@@ -1,0 +1,8 @@
+Input:
+Income = 15000
+Expenses = 11000
+
+Output:
+Cash Flow = 4000
+Status = Healthy Cash Flow
+Recommendation = You can save or invest part of your monthly surplus.

@@ -1,0 +1,2 @@
+Input: Coffee at Starbucks - 150 EGP
+Output: Prediction: Food & Drinks
